@@ -2,7 +2,7 @@
    anthonylasenby.com — shared stylesheet
    Palette:  paper #FCFCFA · ink #171B21 · cmb-blue #24487F
              cmb-ember #C14E20 · hairline #DDDDD6 · faint #5D6470
-   Type:     STIX Two Text (display + body), IBM Plex Mono (labels)
+   Type:     STIX Two Text throughout
    ============================================================ */
 
 :root {
@@ -53,8 +53,7 @@ header.site .wrap {
 .site-name:hover { color: var(--blue); }
 nav.site-nav { display: flex; gap: 22px; }
 nav.site-nav a {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+  font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase;
   color: var(--faint); text-decoration: none;
 }
 nav.site-nav a:hover { color: var(--ember); }
@@ -70,8 +69,7 @@ nav.site-nav a[aria-current="page"] { color: var(--ink); border-bottom: 2px soli
   letter-spacing: -0.01em;
 }
 .hero .role {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase;
+  font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--blue); margin: 0 0 22px;
 }
 .hero p.lede { font-size: 19px; margin: 0; }
@@ -88,8 +86,7 @@ section { padding: 36px 0; }
 section + section { border-top: 1px solid var(--hairline); }
 
 .eyebrow {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+  font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--faint); margin: 0 0 14px;
 }
 
@@ -151,7 +148,7 @@ footer.site {
 }
 footer.site .wrap {
   display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px;
-  font-family: "IBM Plex Mono", monospace; font-size: 12.5px; color: var(--faint);
+  font-size: 14px; color: var(--faint);
 }
 footer.site a { color: var(--faint); text-decoration: none; margin-right: 18px; }
 footer.site a:hover { color: var(--ember); }
